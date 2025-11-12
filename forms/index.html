@@ -1,0 +1,54 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Special+Elite&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <img src="NASA.png" />
+    </header>
+    <main>
+      <!-- form here! -->
+      <form id="login-form">
+        <label for="astronautName">Astronaut name</label>
+        <input
+          type="text"
+          name="astronautName"
+          id="astronautName"
+          placeholder="Neil Armstrong"
+          required
+        />
+
+        <label for="astronautEmail">Astronaut email</label>
+        <input
+          type="email"
+          id="astronautEmail"
+          placeholder="n.armstrong@gmail.com"
+          name="astronautEmail"
+          required
+        />
+
+        <label for="astronautPassword">Password</label>
+        <input
+          name="astronautPassword"
+          type="password"
+          id="astronautPassword"
+          placeholder="password"
+          required
+        />
+
+        <!-- <input type="submit" /> -->
+
+        <button type="submit">submit</button>
+        <button type="button">hi</button>
+      </form>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
